@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/turanar/tournoi/master/EventSudAm.JPG)
