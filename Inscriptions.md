@@ -1,1 +1,1 @@
-Welcome to the tournoi wiki!
+Listes des équipes.
